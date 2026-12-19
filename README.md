@@ -38,7 +38,8 @@ Clone the repository:
 ```Setup
 git clone https://github.com/sulfurleme/PyObfuscate.git
 cd PyObfuscate
-python Encode.py```
+python Encode.py
+```
 
 🚀 Usage
 
