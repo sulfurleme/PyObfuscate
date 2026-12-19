@@ -53,10 +53,6 @@ python Encode.py
 4. Provide your Python source code as requested.
 5. Generate your obfuscated output.
 
-📸 Screenshot
-
-<p align="center">
-  <img src="https://i.ibb.co/sjk6qz3/enc.png" alt="PyObfuscate Screenshot" width="85%" />
 </p>⚠️ Disclaimer
 
 PyObfuscate is intended for educational purposes and legitimate source-code protection.
