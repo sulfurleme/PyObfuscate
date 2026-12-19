@@ -35,15 +35,10 @@ It helps developers make their source code harder to understand through basic co
 
 Clone the repository:
 
+```Setup
 git clone https://github.com/sulfurleme/PyObfuscate.git
-
-Enter the project directory:
-
 cd PyObfuscate
-
-Run the script:
-
-python Encode.py
+python Encode.py```
 
 🚀 Usage
 
